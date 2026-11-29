@@ -5,6 +5,9 @@
 *.tfstate
 *.tfstate.*
 
+# Terraform lock info written during state locking
+.terraform.tfstate.lock.info
+
 # Crash log files
 crash.log
 
@@ -27,3 +30,9 @@ override.tf.json
 
 # Include tfplan files to ignore the plan output of command: terraform plan -out=tfplan
 # example: *tfplan*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
